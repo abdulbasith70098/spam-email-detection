@@ -16,7 +16,7 @@ Python, TensorFlow, pandas, NLTK, scikit-learn, Google Colab
 [Spam Mails Dataset](https://www.kaggle.com/datasets/venky73/spam-mails-dataset) from Kaggle
 
 ## Result
-Test accuracy: __%
+Test accuracy: 95%
 
 ## How to run
 1. Open `spam_detection.ipynb` in Google Colab
